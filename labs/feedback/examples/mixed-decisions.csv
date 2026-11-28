@@ -1,0 +1,4 @@
+case_id,suggestion_id,decision,used_evidence_ids
+mixed,s1,accept,roster
+mixed,s2,reject,roster|obs
+mixed,s3,defer,obs
