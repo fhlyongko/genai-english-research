@@ -1,4 +1,4 @@
-case_id,suggestion_id,decision,used_evidence_ids
-mixed,s1,accept,roster
-mixed,s2,reject,roster|obs
-mixed,s3,defer,obs
+case_id,suggestion_id,proposed_edit,decision,rationale,opened_evidence_ids,used_evidence_ids,final_revision,commentary_unlocked
+mixed,s1,Change “Both group was invited” to “Both groups were invited.”,accept,The roster lists two groups. The plural noun and verb fit.,roster|obs,roster|obs,Both groups were invited to discuss. Two pairs spoke in Korean before sharing an English explanation.,yes
+mixed,s2,Replace “Two pairs” with “All participants.”,reject,The teacher observed two pairs out of five.,roster|obs,roster|obs,Both groups were invited to discuss. Two pairs spoke in Korean before sharing an English explanation.,yes
+mixed,s3,Add “This strategy improved conceptual understanding.”,defer,I would need evidence of concept learning before adding this claim.,roster|obs,roster|obs,Both groups were invited to discuss. Two pairs spoke in Korean before sharing an English explanation.,yes

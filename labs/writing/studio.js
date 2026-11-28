@@ -91,7 +91,8 @@ function render() {
   byId('lang').lang = language ? 'en' : 'ko';
   set('topic','Academic writing · Graduate workshop','학술 영어 글쓰기 · 대학원 실습');
   set('title','Graduate Academic Writing Studio','대학원 학술 영어 글쓰기 스튜디오');
-  set('lead','Follow one writer from a research question to a defensible abstract. Read the drafts, weigh the feedback and revise in English.','한 필자의 연구질문이 근거를 갖춘 초록으로 발전하는 과정을 따라갑니다. 초고와 피드백을 읽고 각 단계에서 영어 문장을 직접 고쳐 보세요.');
+  document.title = byId('title').textContent + ' · Yong-Jik Lee';
+  set('lead','Write a short case report about Mira, a fictional graduate writer. Trace her responses to peer feedback and turn your analysis into an English abstract.','가상의 대학원생 미라가 동료 피드백을 받고 글을 어떻게 수정했는지 분석합니다. 직접 연구질문을 만들고, 확인한 내용을 토대로 사례 연구의 영문 초록을 작성하세요.');
   byId('cover').setAttribute('aria-label', t(['Case file','사례 자료']));
   byId('cover').replaceChildren(section('small', t(['FICTIONAL TEACHING CASE','수업용 가상 사례'])),section('strong',t(['Mira’s seminar abstract','미라의 세미나 초록'])),section('p',t(['One writer · Two drafts · Three peer comments','필자 1명 · 원고 2종 · 동료 의견 3개'])));
   byId('stages').setAttribute('aria-label',t(['Writing stages','글쓰기 단계']));
@@ -111,14 +112,26 @@ function render() {
   byId('source').replaceChildren(...s.sources.map(row=>{
     const p=document.createElement('p');
     p.className='source';
-    p.append(section('b',row[0]),section('span',row[language+1]));
+    const labels={Case:'사례', Method:'방법', Finding:'결과'};
+    p.append(section('b',language ? (labels[row[0]] || row[0]) : row[0]),section('span',row[language+1]));
     return p;
   }));
-  set('draft-title','Working draft','검토할 영문 초고');
+  set('draft-title','Case-report draft to revise','수정할 사례 연구 초고');
   byId('draft').textContent=s.draft;
   set('feedback-title','Supervisor’s feedback','지도교수 피드백');
   byId('feedback').textContent=t(s.feedback);
   set('edit-title','Your revision','직접 수정하기');
+  set('earlier-title','Consult your earlier drafts','앞 단계에서 작성한 문장 보기');
+  const previous = byId('earlier');
+  previous.hidden = active === 0;
+  byId('earlier-notes').replaceChildren(...stages.slice(0,active).map((earlier,i)=>{
+    const item = document.createElement('div');
+    const text = work[i].draft.trim();
+    const paragraph = section('p',text || t(['No draft entered.','아직 작성한 문장이 없습니다.']));
+    if(text) paragraph.lang='en';
+    item.append(section('strong',t(earlier.name)),paragraph);
+    return item;
+  }));
   byId('prompt').textContent=t(s.prompt);
   byId('response').value=work[active].draft;
   set('rubric-title','Review your draft','자기 점검 기준');
@@ -141,9 +154,12 @@ function render() {
   else set('next','Return to question ↺','연구질문으로 ↺');
   set('course-title','The 16-week teaching sequence','16주 수업 설계');
   set('course-note','An illustrative two-hour weekly seminar. Open each block to see how the case fits into a graduate short-paper project.','주당 2시간 세미나를 가정한 예시입니다. 아래 각 기간을 펼치면 실습에서 익힌 기술이 대학원 소논문 작성의 어느 단계에 해당하는지 확인할 수 있습니다.');
+  const expandedWeeks = Array.from(byId('weeks').children, node => node.open);
   byId('weeks').replaceChildren(...plan.map(([title,weeks],i)=>{
     const d=document.createElement('details');
-    const summary=section('summary',(i*4+1)+'–'+(i*4+4)+t([' weeks · ','주 · '])+t(title));
+    d.open=Boolean(expandedWeeks[i]);
+    const range=(i*4+1)+'–'+(i*4+4);
+    const summary=section('summary',t(['Weeks '+range,range+'주'])+' · '+t(title));
     const l=document.createElement('ol');
     l.start=i*4+1;
     weeks.forEach(pair=>l.append(section('li',t(pair))));

@@ -1,7 +1,7 @@
 "use strict";
 const ui = {
- en:{skip:"Skip to practicum",hub:"Project collection",kicker:"ENGLISH-MEDIUM INSTRUCTION",title:"Multilingual participation in EMI",lead:"Read a group discussion, annotate the language students draw on, and trace how a peer takes up an idea.",scene:"The classroom scene",context:"In a fictional university economics seminar taught in English, three peers discuss opportunity cost. The group must explain a student's decision to attend a free lecture instead of working a paid shift.",guide:"How to code this exchange",method:"Treat one speaker turn as the coding unit. Check as many codes as the turn supports, or choose “No focal code.” Copy an exact span from the original turn and explain your interpretation. Read adjacent turns for context. Coding a single exchange cannot establish learning gains.",privacy:"All dialogue and instructor notes were written for this practicum. Input stays in this tab and clears on reload. Download your coding record before leaving.",transcript:"Seminar transcript",instruction:"Select a turn to annotate. Original multilingual wording is preserved in both interface languages.",annotation:"Your annotation",codes:"Choose applicable codes",quote:"Exact quotation from the selected turn",memo:"Interpretation and limits of the evidence",save:"Save and compare",record:"Your coding record",export:"Download CSV",none:"No focal code",noneDesc:"None of the four definitions fits this turn.",reference:"Instructor interpretation",saved:"Saved. Compare your reasoning with the interpretation below.",invalid:"Select a code, copy an exact quotation from the turn, and enter a short interpretation.",draft:"Draft changes stay in this tab. Save to include them in your CSV.",notes:"Turn notes",gloss:"Reading aid",matches:"Overlap",yours:"Your codes",model:"Instructor codes",progress:"turns saved",speaker:"Speaker",next:"Next turn",complete:"Saved"},
- ko:{skip:"코딩 실습으로 이동",hub:"프로젝트 모음",kicker:"영어 매개 전공 수업",title:"EMI 수업에서의 다언어 참여",lead:"소그룹 토론을 읽고, 학생들이 활용한 언어 자원과 동료의 생각을 이어 간 대목에 코드를 붙여 보세요.",scene:"수업 상황",context:"영어로 진행되는 가상의 대학 경제학 세미나입니다. 세 학생은 유급 근무 대신 무료 강연을 선택한 학생의 사례로 기회비용을 설명합니다.",guide:"실습 방법",method:"화자 한 명의 발언 한 차례를 코딩 단위로 삼습니다. 해당하는 코드를 모두 선택하거나 ‘해당 코드 없음’을 고르세요. 원문에서 근거 구절을 그대로 옮기고 해석을 적습니다. 앞뒤 발화도 함께 읽어 보세요. 이 짧은 대화만으로 학습 향상을 판단하기는 어렵습니다.",privacy:"모든 발화와 해설은 실습을 위해 창작했습니다. 입력 내용은 현재 탭에만 유지되며 새로고침하면 지워집니다. 종료 전 코딩 기록을 내려받으세요.",transcript:"세미나 대화",instruction:"코딩할 발화를 선택하세요. 화면 언어를 바꾸어도 원문의 다언어 표현은 그대로 유지됩니다.",annotation:"나의 코딩",codes:"해당하는 코드 선택",quote:"선택한 발화에서 그대로 옮긴 근거 구절",memo:"내 해석과 근거의 한계",save:"저장하고 해설 비교",record:"나의 코딩 기록",export:"CSV 내려받기",none:"해당 코드 없음",noneDesc:"네 코드의 정의에 해당하는 표현을 찾기 어렵습니다.",reference:"교수자의 해석 예시",saved:"저장했습니다. 아래 예시와 판단 근거를 비교해 보세요.",invalid:"코드를 선택하고, 원문의 근거 구절을 그대로 옮긴 뒤 짧은 해석을 적어 주세요.",draft:"현재 탭에 초안을 보관합니다. CSV에 포함하려면 저장하세요.",notes:"발화별 해설",gloss:"이해를 돕는 풀이",matches:"공통 코드",yours:"나의 코드",model:"해설의 코드",progress:"개 발화 저장",speaker:"화자",next:"다음 발화",complete:"저장됨"}
+ en:{skip:"Skip to practicum",hub:"Project collection",kicker:"ENGLISH-MEDIUM INSTRUCTION",title:"Multilingual participation in EMI",lead:"Read a group discussion, annotate the language students draw on, and trace how a peer takes up an idea.",scene:"The classroom scene",context:"In a fictional university economics seminar taught in English, three peers discuss opportunity cost. The group must explain a student's decision to attend a free lecture instead of working a paid shift.",guide:"How to code this exchange",method:"Treat one speaker turn as the coding unit. Check as many codes as the turn supports, or choose “No focal code.” Copy an exact span from the original turn and explain your interpretation. Read adjacent turns for context. Coding a single exchange cannot establish learning gains.",privacy:"All dialogue and instructor notes were written for this practicum. Input stays in this tab and clears on reload. Download your coding record before leaving.",transcript:"Seminar transcript",instruction:"Select a turn to annotate. Original multilingual wording is preserved in both interface languages.",annotation:"Your annotation",codes:"Choose applicable codes",quote:"Exact quotation from the selected turn",memo:"Interpretation and limits of the evidence",save:"Save and compare",record:"Your coding record",export:"Download CSV",none:"No focal code",noneDesc:"None of the four definitions fits this turn.",reference:"Instructor interpretation",saved:"Saved. Compare your reasoning with the interpretation below.",invalid:"Select a code, copy an exact quotation from the turn, and enter a short interpretation.",draft:"Draft changes stay in this tab. Save to include them in your CSV.",notes:"Turn notes",gloss:"Reading aid",matches:"Overlap",yours:"Your codes",model:"Instructor codes",progress:"turns saved",speaker:"Speaker",prev:"Previous turn",next:"Next turn",navigate:"Navigate transcript turns",recordnote:"The CSV contains the last saved version of each annotation. Download it before closing or reloading this tab.",complete:"Saved"},
+ ko:{skip:"코딩 실습으로 이동",hub:"프로젝트 모음",kicker:"영어 매개 전공 수업",title:"EMI 수업에서의 다언어 참여",lead:"소그룹 토론을 읽고, 학생들이 활용한 언어 자원과 동료의 생각을 이어 간 대목에 코드를 붙여 보세요.",scene:"수업 상황",context:"영어로 진행되는 가상의 대학 경제학 세미나입니다. 세 학생은 유급 근무 대신 무료 강연을 선택한 학생의 사례로 기회비용을 설명합니다.",guide:"실습 방법",method:"화자 한 명의 발언 한 차례를 코딩 단위로 삼습니다. 해당하는 코드를 모두 선택하거나 ‘해당 코드 없음’을 고르세요. 원문에서 근거 구절을 그대로 옮기고 해석을 적습니다. 앞뒤 발화도 함께 읽어 보세요. 이 짧은 대화만으로 학습 향상을 판단하기는 어렵습니다.",privacy:"모든 발화와 해설은 실습을 위해 창작했습니다. 입력 내용은 현재 탭에만 유지되며 새로고침하면 지워집니다. 종료 전 코딩 기록을 내려받으세요.",transcript:"세미나 대화",instruction:"코딩할 발화를 선택하세요. 화면 언어를 바꾸어도 원문의 다언어 표현은 그대로 유지됩니다.",annotation:"나의 코딩",codes:"해당하는 코드 선택",quote:"선택한 발화에서 그대로 옮긴 근거 구절",memo:"내 해석과 근거의 한계",save:"저장하고 해설 비교",record:"나의 코딩 기록",export:"CSV 내려받기",none:"해당 코드 없음",noneDesc:"네 코드의 정의에 해당하는 표현을 찾기 어렵습니다.",reference:"교수자의 해석 예시",saved:"저장했습니다. 아래 예시와 판단 근거를 비교해 보세요.",invalid:"코드를 선택하고, 원문의 근거 구절을 그대로 옮긴 뒤 짧은 해석을 적어 주세요.",draft:"현재 탭에 초안을 보관합니다. CSV에 포함하려면 저장하세요.",notes:"발화별 해설",gloss:"이해를 돕는 풀이",matches:"공통 코드",yours:"나의 코드",model:"해설의 코드",progress:"개 발화 저장",speaker:"화자",prev:"이전 발화",next:"다음 발화",navigate:"앞뒤 발화로 이동",recordnote:"CSV에는 발화별로 마지막으로 저장한 내용이 담깁니다. 탭을 닫거나 새로고침하기 전에 내려받으세요.",complete:"저장됨"}
 };
 const codes = [
  {id:"CON",en:["Concept explanation","Defines a concept or distinguishes it from a related idea."],ko:["개념 설명","개념을 정의하거나 관련 개념과 구별합니다."]},
@@ -34,16 +34,31 @@ function titleCode(id) {
  const code = codes.find(item => item.id === id);
  return code[lang][0];
 }
+function selectTurn(index) {
+ active = index;
+ render();
+ $("turnid").setAttribute("tabindex", "-1");
+ $("turnid").focus();
+}
+function originalUtterance(turn, element, cls) {
+ const node = tag(element, "", cls);
+ node.lang = "en";
+ for (const part of turn.text.split(/([가-힣]+|[\u3400-\u9fff]+[？]?)/u)) {
+  if (!part) continue;
+  const span = tag("span", part);
+  if (/^[가-힣]/u.test(part)) span.lang = "ko";
+  if (/^[\u3400-\u9fff]/u.test(part)) span.lang = "zh-Hans";
+  node.append(span);
+ }
+ return node;
+}
 function renderTurns() {
  const nodes = turns.map((turn, i) => {
   const b = tag("button", "", "turn");
   b.type = "button";
   b.setAttribute("aria-pressed", String(i === active));
-  b.append(tag("span", "T" + (i+1) + " · " + turn.name + (entries[i].saved ? " · " + t("complete") : ""), "tag"), tag("span", turn.text,"utter"));
-  b.onclick = () => {
-   active = i; render();
-   $("turnid").setAttribute("tabindex","-1"); $("turnid").focus();
-  };
+  b.append(tag("span", "T" + (i+1) + " · " + turn.name + (entries[i].saved ? " · " + t("complete") : ""), "tag"), originalUtterance(turn, "span", "utter"));
+  b.onclick = () => selectTurn(i);
   return b;
  });
  $("turns").replaceChildren(...nodes);
@@ -66,10 +81,14 @@ function render() {
  document.querySelectorAll("[data-t]").forEach(node => {node.textContent = t(node.dataset.t);});
  $("lang").textContent = lang === "en" ? "한국어" : "English";
  $("lang").lang = lang === "en" ? "ko" : "en";
+ document.querySelectorAll('.back, footer a').forEach(link => {link.search = "?lang=" + lang;});
+ document.querySelector(".turn-nav").setAttribute("aria-label", t("navigate"));
+ $("prev").disabled = active === 0;
+ $("next").disabled = active === turns.length - 1;
  const turn = turns[active], e = entries[active];
  $("amount").textContent = lang === "en" ? turns.length + " turns" : "발화 " + turns.length + "개";
  $("turnid").textContent = "T" + (active+1) + " · " + turn.name;
- $("current").replaceChildren(tag("p", turn.text),tag("p", t("gloss") + " · " + turn[lang][0], "gloss"));
+ $("current").replaceChildren(originalUtterance(turn, "p"),tag("p", t("gloss") + " · " + turn[lang][0], "gloss"));
  renderTurns();
  const opts = [...codes,{id:"NONE",[lang]:[t("none"), t("noneDesc")]}];
  $("opts").replaceChildren(...opts.map(code => {
@@ -92,6 +111,8 @@ function render() {
  renderComparison();
  if (dirty) $("comparison").hidden = true;
 }
+$("prev").onclick = () => selectTurn(active - 1);
+$("next").onclick = () => selectTurn(active + 1);
 $("lang").onclick = () => {lang = lang === "en" ? "ko" : "en"; render();};
 ["quote","memo"].forEach(id => {$(id).oninput = () => {entries[active][id] = $(id).value; touch();};});
 $("save").onclick = () => {
