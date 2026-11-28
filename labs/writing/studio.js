@@ -91,7 +91,7 @@ function render() {
   byId('lang').lang = language ? 'en' : 'ko';
   set('topic','Academic writing · Graduate workshop','학술 영어 글쓰기 · 대학원 실습');
   set('title','Graduate Academic Writing Studio','대학원 학술 영어 글쓰기 스튜디오');
-  document.title = byId('title').textContent + ' · Yong-Jik Lee';
+  document.title = byId('title').textContent;
   set('lead','Write a short case report about Mira, a fictional graduate writer. Trace her responses to peer feedback and turn your analysis into an English abstract.','가상의 대학원생 미라가 동료 피드백을 받고 글을 어떻게 수정했는지 분석합니다. 직접 연구질문을 만들고, 확인한 내용을 토대로 사례 연구의 영문 초록을 작성하세요.');
   byId('cover').setAttribute('aria-label', t(['Case file','사례 자료']));
   byId('cover').replaceChildren(section('small', t(['FICTIONAL TEACHING CASE','수업용 가상 사례'])),section('strong',t(['Mira’s seminar abstract','미라의 세미나 초록'])),section('p',t(['One writer · Two drafts · Three peer comments','필자 1명 · 원고 2종 · 동료 의견 3개'])));

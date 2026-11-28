@@ -1,7 +1,5 @@
 # English Education Labs
 
-**이용직 · 국립창원대학교 | Yong-Jik Lee · Changwon National University**
-
 학생이 AI 첨삭을 받아들인 이유, 초록에서 주장할 수 있는 범위, 다언어 토론에서 해석의 근거가 되는 발화를 직접 살펴보는 한영 실습 세 편입니다. 수업용으로 집필한 가상 사례를 사용하며, 학생은 로그인 없이 브라우저에서 참여할 수 있습니다.
 
 **[대표 사례 바로 체험하기](https://fhlyongko.github.io/genai-english-research/labs/feedback/?case=mixed&lang=ko)** · [전체 실습 열기](https://fhlyongko.github.io/genai-english-research/labs/?lang=ko) · [English instructor guide](#english-instructor-guide)
