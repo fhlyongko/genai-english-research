@@ -1,7 +1,8 @@
 'use strict';
 const get=id=>document.getElementById(id);
 let english=new URLSearchParams(location.search).get('lang')==='en';
-let current=0;
+const requestedCase = new URLSearchParams(location.search).get('case');
+let current = Math.max(0, cases.findIndex(item => item.id === requestedCase));
 const records=new Map();
 const decisions=['accept','modify','reject','defer'];
 const labels=[['수용','Accept'],['수정 후 수용','Modify'],['거절','Reject'],['보류','Defer']];
