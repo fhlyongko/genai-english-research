@@ -1,6 +1,6 @@
 # English Education Labs
 
-학생이 AI 첨삭을 받아들인 이유, 초록에서 주장할 수 있는 범위, 다언어 토론에서 해석의 근거가 되는 발화를 직접 살펴보는 한영 실습 세 편입니다. 수업용으로 집필한 가상 사례를 사용하며, 학생은 로그인 없이 브라우저에서 참여할 수 있습니다.
+학생이 AI 첨삭을 받아들인 이유, 초록에서 주장할 수 있는 범위, 다언어 토론에서 해석의 근거가 되는 발화를 직접 살펴보는 한영 실습 세 편입니다. 수업용으로 집필한 가상 사례를 사용하며, 학생은 공개 모드로 체험하거나 [로그인형 학습 공간](https://english-education-labs.fhlyongko.chatgpt.site/?lang=ko)에서 작성물을 계정에 저장하고 제출할 수 있습니다.
 
 **[대표 사례 바로 체험하기](https://fhlyongko.github.io/genai-english-research/labs/feedback/?case=mixed&lang=ko)** · [전체 실습 열기](https://fhlyongko.github.io/genai-english-research/labs/?lang=ko) · [English instructor guide](#english-instructor-guide)
 
@@ -20,6 +20,8 @@
 2. **짝 토론.** 판단이 엇갈린 제안을 하나 고릅니다. “어느 단어나 관찰 기록이 그 판단을 뒷받침하나요?”라고 묻고, 각자 쓴 최종 문장을 비교합니다.
 3. **결과 확인.** 실습 화면에서 해설을 열고 CSV를 내려받습니다. 제출이 필요하면 교수자가 지정한 LMS나 과제 제출 경로를 사용합니다. 입력한 기록을 보관하려면 화면을 떠나거나 새로고침하기 전에 내려받으세요.
 
+**로그인형 실습 운영.** 교수자는 학습 공간에서 학생의 ChatGPT 로그인 이메일과 이름을 등록합니다. 학생은 그 계정으로 로그인한 뒤 실습에서 학습 기록을 저장하고 저장본을 제출할 수 있습니다. 학생은 본인 기록과 제출물을 열고 내려받을 수 있으며, 교수자는 수강생별로 저장 기록과 제출 이력을 확인할 수 있습니다.
+
 **CSV를 읽을 때** 한 행은 AI의 개별 제안 하나입니다. 같은 사례의 최종 문장과 근거 자료 ID는 여러 행에 반복됩니다. 해당 문장을 학생이 여러 번 수정한 것으로 집계하면 수정 횟수가 부풀려집니다. 또한 자료를 열어 본 기록과 학생이 판단에 활용했다고 표시한 기록은 각각 별도 열에 담깁니다. [예제 CSV](feedback/examples/mixed-decisions.csv) · [기록 항목과 해석 안내](feedback/README.md)
 
 ## English instructor guide
@@ -32,7 +34,7 @@
 | [Graduate Academic Writing Studio](https://fhlyongko.github.io/genai-english-research/labs/writing/?lang=en) | Have learners use Mira’s revisions as evidence for their own case-report abstract. | Where does the conclusion extend beyond the case evidence? |
 | [Multilingual Participation in EMI](https://fhlyongko.github.io/genai-english-research/labs/emi/?lang=en) | Ask two readers to code the same turn and quote the words that support each reading. | How does the next speaker’s response affect your interpretation? |
 
-Each lab uses fictional teaching materials. Instructor commentaries offer interpretations for discussion. For assessment, read the learner’s reasoning alongside the selected label. The exercises have not been validated as research measures. Ask learners to download their work before leaving or refreshing the page and submit it through your course platform if required.
+Each lab uses fictional teaching materials. Instructor commentaries offer interpretations for discussion. For assessment, read the learner’s reasoning alongside the selected label. The exercises have not been validated as research measures. Open the [signed-in course dashboard](https://english-education-labs.fhlyongko.chatgpt.site/?lang=en) to save drafts and submit results. Students can review and download their own records. The instructor can register enrolled students and review their saved work and submissions. In open practice, download work before leaving or refreshing the page.
 
 ## 소스 파일과 실행 방법 · Source and local use
 

@@ -84,6 +84,9 @@ const section = (tag, text) => {
 const set = (id, en, ko) => {byId(id).textContent = t([en,ko]);};
 function render() {
   document.documentElement.lang = language ? 'ko' : 'en';
+  byId('course-portal').search = '?lang=' + (language ? 'ko' : 'en');
+  set('course-portal','Open the signed-in lab to save and submit work','로그인형 실습으로 이동 · 기록 저장 및 제출');
+
   set('skip','Skip to workshop','실습으로 바로가기');
   set('home','← All projects','← 전체 프로젝트');
   byId('home').href = '../?lang=' + (language ? 'ko' : 'en');

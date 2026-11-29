@@ -78,6 +78,9 @@ function touch() {
 }
 function render() {
  document.documentElement.lang = lang;
+ $('course-portal').search = '?lang=' + lang;
+ $('course-portal').textContent = lang === 'ko' ? '로그인형 실습으로 이동 · 기록 저장 및 제출' : 'Open the signed-in lab to save and submit work';
+
  document.querySelectorAll("[data-t]").forEach(node => {node.textContent = t(node.dataset.t);});
  $("lang").textContent = lang === "en" ? "한국어" : "English";
  $("lang").lang = lang === "en" ? "ko" : "en";

@@ -14,6 +14,11 @@ function put(id,txt){get(id).textContent=txt}
 function shell(){
  document.documentElement.lang=t('ko','en');
  get('back').href=english?'../?lang=en':'../';
+ const portal = get('course-portal');
+ const portalQuery = new URLSearchParams({lang:t('ko','en'), case:cases[current].id});
+ portal.search = portalQuery;
+ portal.textContent = t('로그인형 실습으로 이동 · 기록 저장 및 제출','Open the signed-in lab to save and submit work');
+
  put('export-status','');put('skip',t('실습으로 이동','Skip to activity'));put('back',t('← 프로젝트 홈','← Project home'));put('lang',t('English','한국어'));get('lang').lang=t('en','ko');
  put('title',t('AI가 고친 문장, 그대로 제출할까요?','Would you submit this revision?'));
  put('intro',t('영어 초안과 AI의 제안을 읽고 근거를 확인하세요. 여섯 개의 가상 사례에서 제안별로 판단을 내리고 최종 문장을 직접 씁니다.','Read the English draft and proposed AI edits. Inspect the evidence, judge each suggestion, and write your own final sentence across six fictional cases.'));
