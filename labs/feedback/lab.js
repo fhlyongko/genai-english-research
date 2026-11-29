@@ -17,7 +17,7 @@ function shell(){
  const portal = get('course-portal');
  const portalQuery = new URLSearchParams({lang:t('ko','en'), case:cases[current].id});
  portal.search = portalQuery;
- portal.textContent = t('로그인형 실습으로 이동 · 기록 저장 및 제출','Open the signed-in lab to save and submit work');
+ portal.textContent = t('학습 공간으로 이동 · 기록 저장 및 제출','Open the course lab to save and submit work');
 
  put('export-status','');put('skip',t('실습으로 이동','Skip to activity'));put('back',t('← 프로젝트 홈','← Project home'));put('lang',t('English','한국어'));get('lang').lang=t('en','ko');
  put('title',t('AI가 고친 문장, 그대로 제출할까요?','Would you submit this revision?'));
